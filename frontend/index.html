@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="NexChat — Real-time messaging platform. Chat privately or in groups with Gemini AI smart replies." />
+  <title>NextChat — Real-Time Chat</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet" />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/chat.css" />
+
+  <!-- SockJS + STOMP (CDN — no Node required) -->
+  <script src="https://cdn.jsdelivr.net/npm/sockjs-client@1.6.1/dist/sockjs.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@stomp/stompjs@7.0.0/bundles/stomp.umd.min.js"></script>
+</head>
+
+<body>
+  <div id="app">
+    <!-- Rendered by app.js -->
+    <div class="splash">
+      <div class="splash-logo">💬</div>
+      <div class="splash-name">NextChat</div>
+      <div class="loader" style="margin-top:20px;"></div>
+    </div>
+  </div>
+
+  <!-- App modules (type="module" for ES6 imports) -->
+  <script type="module" src="js/app.js"></script>
+</body>
+
+</html>
